@@ -36,7 +36,6 @@ const academic = (slug: string, name: string, subject: string): Achiever => ({
 const firstSolo = (slug: string, name: string): Achiever => ({
   name,
   photo: `/images/gallery/first-solo/${slug}-thumb.webp`,
-  poster: `/images/gallery/first-solo/${slug}.webp`,
   photoPosition: "object-[center_35%]",
 });
 
@@ -65,6 +64,8 @@ export const milestoneCategories: MilestoneCategory[] = [
       academic("abishek", "Abishek", "Meteorology"),
       academic("navaneeth", "Navaneeth", "Radio Telephony (RT)"),
       academic("yazeed", "Yazeed", "Radio Telephony (RT)"),
+      academic("hiba", "Hiba", "RTR Part 1"),
+      academic("irfana", "Irfana", "Air Regulations"),
     ],
   },
   {
