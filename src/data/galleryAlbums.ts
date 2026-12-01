@@ -63,6 +63,11 @@ export const galleryAlbums: GalleryAlbum[] = [
       solo("salman-fayis-t", "Salman Fayis T"),
       solo("muhammed-ashil", "Muhammed Ashil"),
       solo("aadil-manzoor-muhamad", "Aadil Manzoor Muhamad"),
+      solo("shameem", "Shameem"),
+      solo("nidha", "Nidha"),
+      solo("ahal-sree-binoj-kummen", "Ahal Sree Binoj Kummen"),
+      solo("anas", "Anas"),
+      solo("rihan", "Rihan"),
     ],
   },
 ];

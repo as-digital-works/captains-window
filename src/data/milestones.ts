@@ -81,6 +81,11 @@ export const milestoneCategories: MilestoneCategory[] = [
       firstSolo("salman-fayis-t", "Salman Fayis T"),
       firstSolo("muhammed-ashil", "Muhammed Ashil"),
       firstSolo("aadil-manzoor-muhamad", "Aadil Manzoor Muhamad"),
+      firstSolo("shameem", "Shameem"),
+      firstSolo("nidha", "Nidha"),
+      firstSolo("ahal-sree-binoj-kummen", "Ahal Sree Binoj Kummen"),
+      firstSolo("anas", "Anas"),
+      firstSolo("rihan", "Rihan"),
     ],
   },
 ];
