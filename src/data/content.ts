@@ -546,6 +546,8 @@ const flyingFacilityLocations: LocationEntry[] = [
     lon: 99,
     category: "flying-facility",
     categoryLabel: "Flying Facility",
+    // Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons (see public/image-credits.txt)
+    image: "/images/destinations/indonesia-borobudur.jpg",
     description:
       "Flight training in Southeast Asia, giving cadets experience of a fast-growing regional aviation market and tropical flying conditions.",
     highlight: "Flight training in fast-growing Southeast Asia",
@@ -558,6 +560,8 @@ const flyingFacilityLocations: LocationEntry[] = [
     lon: 112,
     category: "flying-facility",
     categoryLabel: "Flying Facility",
+    // Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons (see public/image-credits.txt)
+    image: "/images/destinations/philippines-chocolate-hills.jpg",
     description:
       "Flight training in an English-speaking aviation environment, popular with international cadets building their hours in Asia.",
     highlight: "English-speaking flight training in Asia",
