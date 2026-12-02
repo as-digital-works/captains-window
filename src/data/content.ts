@@ -69,7 +69,7 @@ export const stats = [
   { value: 35, suffix: "+", label: "Qualified Instructors" },
   { value: 1800, suffix: "+", label: "Graduates" },
   { value: 15, suffix: "+", label: "Years Experience" },
-  { value: 7, suffix: "", label: "Training Countries" },
+  { value: 9, suffix: "", label: "Training Countries" },
 ];
 
 /** "What Sets Us Apart" (About page) — from the client's brochure. */
@@ -82,7 +82,7 @@ export const differentiators = [
   },
   {
     title: "A global network",
-    text: "Training partners in seven countries, matched to each student's licence, budget and timeline.",
+    text: "Training partners in nine countries, matched to each student's licence, budget and timeline.",
   },
 ];
 
@@ -94,11 +94,10 @@ export const journey = [
   },
   { year: "2022", text: "Home campus opens at HiLite Business Park, Calicut." },
   { year: "2023", text: "First cadets begin flight training overseas, in Serbia and South Africa." },
-  { year: "2024", text: "Gurgaon ground training office opens, serving Delhi NCR." },
   { year: "2025", text: "Ajman office opens, serving students across the UAE." },
   {
     year: "2026",
-    text: "Captains' Window India Pvt Ltd is incorporated. Parents pin epaulettes on a full batch of cadets at our first Guiding the Journey ceremony.",
+    text: "Captains' Window India Pvt. Ltd. is incorporated, marking a significant milestone in our journey.",
   },
 ];
 
@@ -540,6 +539,30 @@ const flyingFacilityLocations: LocationEntry[] = [
     highlight: "European flight training with a growing cadet community",
     contactPhones: ["+91 8606745000", "+971 522954787"],
   },
+  {
+    id: "indonesia",
+    name: "Indonesia",
+    lat: -27.5,
+    lon: 99,
+    category: "flying-facility",
+    categoryLabel: "Flying Facility",
+    description:
+      "Flight training in Southeast Asia, giving cadets experience of a fast-growing regional aviation market and tropical flying conditions.",
+    highlight: "Flight training in fast-growing Southeast Asia",
+    contactPhones: ["+91 8606745000", "+971 522954787"],
+  },
+  {
+    id: "philippines",
+    name: "Philippines",
+    lat: -13.2,
+    lon: 112,
+    category: "flying-facility",
+    categoryLabel: "Flying Facility",
+    description:
+      "Flight training in an English-speaking aviation environment, popular with international cadets building their hours in Asia.",
+    highlight: "English-speaking flight training in Asia",
+    contactPhones: ["+91 8606745000", "+971 522954787"],
+  },
 ];
 
 const groundTrainingLocations: LocationEntry[] = [
@@ -620,7 +643,7 @@ export const globes: GlobeConfig[] = [
     id: "flying-facilities",
     eyebrow: "Where We Fly",
     title: "Flying Facilities Worldwide",
-    description: "Partner flight training facilities across seven countries.",
+    description: "Partner flight training facilities across nine countries.",
     locations: flyingFacilityLocations,
   },
   {

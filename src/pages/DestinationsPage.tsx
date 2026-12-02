@@ -7,7 +7,7 @@ import { globes } from "../data/content";
 import { useScrollToHash } from "../hooks/useScrollToHash";
 
 export function DestinationsPage() {
-  usePageMeta("Destinations", "Our ground training facilities in Calicut, Gurgaon and Ajman, and partner flying facilities across seven countries.");
+  usePageMeta("Destinations", "Our ground training facilities in Calicut, Gurgaon and Ajman, and partner flying facilities across nine countries.");
   useScrollToHash();
 
   return (
