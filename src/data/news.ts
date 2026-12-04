@@ -27,6 +27,32 @@ export type NewsPost = {
 
 const posts: NewsPost[] = [
   {
+    slug: "future-of-aviation-in-india",
+    title: "The Future of Aviation in India: A New Era of Growth and Opportunities",
+    order: 0,
+    excerpt:
+      "With 1,700 aircraft on order, India may need 25,000 to 30,000 more pilots. Here's what the coming decade could mean for aspiring pilots.",
+    coverImage: "/images/aviators-corner/future-of-aviation-india.webp",
+    coverPosition: "object-[center_60%]",
+    content: `India's aviation industry is preparing for a major transformation over the next decade. With airlines expanding their fleets, increasing passenger traffic and growing investment in aviation infrastructure, the country is set to witness significant growth in the coming years.
+
+According to Union Civil Aviation Minister K. Ram Mohan Naidu, India may require an additional 25,000 to 30,000 pilots to operate the 1,700 aircraft currently on order with Boeing and Airbus. This highlights the scale of expansion expected in India's aviation sector over the coming years.
+
+India currently has approximately 8,000 pilots for a fleet of 834 aircraft, although 2,000 to 3,000 pilots are not actively flying. The Minister also highlighted that operating a single aircraft on a regular schedule requires around 10 to 15 pilots, making workforce expansion an important priority.
+
+## Strengthening India's Pilot Training Ecosystem
+As the aviation industry grows over the next 10 years, strengthening India's pilot training infrastructure will become increasingly important. Expanding Flying Training Organisations (FTOs), improving training facilities and developing skilled aviation professionals will be essential to meeting future requirements.
+
+The Minister emphasised the need to build a stronger domestic training ecosystem to prepare the next generation of aviation professionals.
+
+## A Promising Future for Aspiring Pilots
+India is already witnessing remarkable growth in air travel, with approximately 4.8 lakh passengers travelling by air every day. As more aircraft join airline fleets and connectivity continues to improve, the demand for qualified pilots is expected to rise.
+
+For aspiring pilots, the coming decade could bring significant opportunities to enter the aviation industry. With the right training, preparation and guidance, they can become part of India's next chapter of aviation growth.
+
+The next 10 years could shape a new era for Indian aviation, and today's aspiring pilots could be tomorrow's professionals leading this transformation.`,
+  },
+  {
     slug: "conventional-vs-cadet-pilot-programme",
     title: "Conventional vs Cadet Pilot Programme",
     order: 1,
