@@ -1,4 +1,4 @@
-import { Briefcase, BookOpen, Clock, Compass, GraduationCap, Mail, MessagesSquare, Phone, PlaneTakeoff } from "lucide-react";
+import { Briefcase, BookOpen, Clock, Compass, GraduationCap, Mail, MessagesSquare, Phone } from "lucide-react";
 import { usePageMeta } from "../../hooks/usePageMeta";
 import { PageBanner } from "../../components/PageBanner";
 import { Reveal } from "../../components/Reveal";
@@ -10,12 +10,12 @@ import { external, telHref } from "../../lib/links";
 
 const service = services.find((s) => s.id === "uae")!;
 const ajman = allLocations.find((l) => l.id === "ajman-uae")!;
-const icons = [Compass, BookOpen, GraduationCap, Briefcase, PlaneTakeoff, MessagesSquare];
+const icons = [Compass, BookOpen, GraduationCap, Briefcase, MessagesSquare];
 
 export function UaeServicesPage() {
   usePageMeta(
     "UAE Services",
-    "Captains' Window in the UAE: career advisory, DGCA ground school, flight school admissions, airline selection preparation and cabin crew pathways from our Ajman office."
+    "Captains' Window in the UAE: career advisory, DGCA ground school, flight school admissions and airline selection preparation from our Ajman office."
   );
   const whatsapp = ajman.phone?.replace(/[^\d]/g, "");
 
@@ -30,11 +30,11 @@ export function UaeServicesPage() {
             <p className="mt-4 text-ink-600 text-base md:text-lg leading-relaxed">{service.detail}</p>
           </Reveal>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {uaeServices.map((s, i) => {
               const Icon = icons[i % icons.length];
               return (
-                <Reveal key={s.title} delay={(i % 3) * 0.07} className="h-full">
+                <Reveal key={s.title} delay={(i % 3) * 0.07} className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc((100%-3rem)/3)]">
                   <div className="card-light rounded-2xl p-7 md:p-8 h-full flex flex-col">
                     <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-navy-950 text-white mb-5">
                       <Icon size={22} />

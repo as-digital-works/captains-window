@@ -5,11 +5,11 @@ export const brand = {
   taglines: ["Where Dreams Take Flight: Crafting Future Aviators."],
   positioning: "A Global Aviation Training Ecosystem",
   story:
-    "Captain's Window was founded with a clear vision: to bridge the gap between aviation aspirations and real career opportunities. We recognized that aspiring pilots and cabin crew professionals need more than just information — they need reliable guidance, structured pathways, and continuous support to navigate the aviation industry. We assist students from the very first stage of their aviation journey. Through professional career counselling, pilot ground classes, airline mentoring, and admission guidance for flight schools in India and internationally, we help students make informed decisions about their training and future careers. Our team includes experienced aviation professionals who understand the industry and provide practical insights into aviation training and career pathways. With the right guidance and industry knowledge, we support aspiring candidates in building a clear and confident path toward aviation careers. Today, Captains' Window Group continues to guide and support future aviation professionals with a personalized approach, helping them take their first step toward successful careers in the global aviation industry.",
+    "Captain's Window was founded with a clear vision: to bridge the gap between aviation aspirations and real career opportunities. We recognized that aspiring pilots need more than just information — they need reliable guidance, structured pathways, and continuous support to navigate the aviation industry. We assist students from the very first stage of their aviation journey. Through professional career counselling, pilot ground classes, airline mentoring, and admission guidance for flight schools in India and internationally, we help students make informed decisions about their training and future careers. Our team includes experienced aviation professionals who understand the industry and provide practical insights into aviation training and career pathways. With the right guidance and industry knowledge, we support aspiring candidates in building a clear and confident path toward aviation careers. Today, Captains' Window Group continues to guide and support future aviation professionals with a personalized approach, helping them take their first step toward successful careers in the global aviation industry.",
   mission:
     "To empower aspiring aviation professionals with expert guidance, comprehensive training support, and structured pathways that transform dreams into successful careers. We are committed to providing personalized mentorship, transparent advice, and unwavering support throughout every student's aviation journey.",
   vision:
-    "To be the most trusted aviation career consultancy, recognized for excellence in student guidance, industry partnerships, and career success rates. We envision a future where every aspiring pilot and cabin crew professional has access to world-class training pathways and expert mentorship.",
+    "To be the most trusted aviation career consultancy, recognized for excellence in student guidance, industry partnerships, and career success rates. We envision a future where every aspiring pilot has access to world-class training pathways and expert mentorship.",
   badge: "GLOBAL COLLABORATION · YEARS OF EXPERTISE · WORLDWIDE OPPORTUNITIES",
 };
 
@@ -116,10 +116,6 @@ export const uaeServices = [
     title: "Airline Selection Preparation",
     text: "Aptitude tests, technical and HR interviews, group exercises and simulator assessments.",
   },
-  {
-    title: "Cabin Crew Pathway",
-    text: "Airline requirements, CV and photography, presentation standards, open days and final interviews.",
-  },
   { title: "Aviation Career Consultation", text: "A one-to-one session to define the right aviation career." },
 ];
 
@@ -168,7 +164,7 @@ export const services: Service[] = [
     id: "uae",
     path: "/services/uae",
     title: "UAE Services",
-    summary: "Career advisory, ground school, admissions and cabin crew pathways from our Ajman office.",
+    summary: "Career advisory, ground school, admissions and airline selection preparation from our Ajman office.",
     detail: "Our Ajman office serves students and families across the UAE. Every engagement begins with a consultation.",
   },
 ];
@@ -598,8 +594,8 @@ const groundTrainingLocations: LocationEntry[] = [
     description: "Our ground training facility serving North India, bringing the same structured ground school and career guidance to cadets based near Delhi NCR.",
     highlight: "Ground training facility serving North India",
     address: "Vipul Plaza, Suncity, 1st Floor – Unit No. 121-123, Sector 54, Golf Course Road, Gurgaon, 122011",
-    phone: "+91 7034 41 6000",
-    contactPhones: ["+91 7034 41 6000"],
+    phone: "+91 70345 16000",
+    contactPhones: ["+91 70345 16000", "+91 70344 16000"],
     // Google business listing link from the client (Captains' Window India Pvt. Ltd., Gurgaon).
     mapsUrl: "https://share.google/x2NH4g0Kl6CI7SRjv",
     showMapEmbed: true,
@@ -674,8 +670,12 @@ export const allLocations: LocationEntry[] = [
 
 export const contact = {
   address: "Room No. 1318, 3rd Floor, HiLite Business Park, Calicut, Kerala, India – 673014",
+  /** Calicut (head office) numbers. The first is used by the "Call Now" buttons. */
   phones: ["+91 8606 74 5000", "+91 8606 74 6000"],
+  phonesGurgaon: ["+91 70345 16000", "+91 70344 16000"],
   whatsapp: "+91 8606745000",
+  /** The first number is the one the Contact page chat button opens. */
+  whatsappGurgaon: ["+91 70344 16000", "+91 70345 16000"],
   whatsappUAE: "+971 522954787",
   whatsappUAEPending: false,
   email: "info@captainswindow.in",

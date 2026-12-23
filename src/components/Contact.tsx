@@ -23,11 +23,11 @@ const quickReplies = [
   "I'd like a free consultancy call",
 ];
 
-type WhatsAppTab = { id: string; label: string; number: string | null };
+type WhatsAppTab = { id: string; label: string; number: string | null; others?: string[] };
 
 const whatsappTabs: WhatsAppTab[] = [
   { id: "calicut", label: "Calicut, Kerala", number: contact.whatsapp },
-  { id: "gurgaon", label: "Gurgaon, India", number: "+91 7034 41 6000" },
+  { id: "gurgaon", label: "Gurgaon, India", number: contact.whatsappGurgaon[0], others: contact.whatsappGurgaon.slice(1) },
   { id: "uae", label: "UAE (Ajman)", number: contact.whatsappUAEPending ? null : contact.whatsappUAE },
 ];
 
@@ -58,11 +58,16 @@ export function Contact() {
               <div>
                 <div className="text-navy-900 text-sm font-medium mb-1">Phone</div>
                 <div className="text-ink-600 text-sm leading-relaxed">
-                  {contact.phones.map((p) => (
-                    <a key={p} href={`tel:${p.replace(/\s/g, "")}`} className="block hover:text-red-600">
-                      {p}
-                    </a>
-                  ))}
+                  {[
+                    { label: "Calicut, Kerala", numbers: contact.phones },
+                    { label: "Gurgaon, India", numbers: contact.phonesGurgaon },
+                  ].map((office) =>
+                    office.numbers.map((p) => (
+                      <a key={p} href={telHref(p)} className="block hover:text-red-600">
+                        {office.label}: {p}
+                      </a>
+                    ))
+                  )}
                 </div>
               </div>
             </div>
@@ -73,14 +78,16 @@ export function Contact() {
                 <div className="text-ink-600 text-sm leading-relaxed">
                   {whatsappTabs.map((tab) =>
                     tab.number ? (
-                      <a
-                        key={tab.id}
-                        href={`https://wa.me/${tab.number.replace(/\D/g, "")}`}
-                        {...external}
-                        className="block hover:text-red-600"
-                      >
-                        {tab.label}: {tab.number}
-                      </a>
+                      [tab.number, ...(tab.others ?? [])].map((n) => (
+                        <a
+                          key={n}
+                          href={`https://wa.me/${n.replace(/\D/g, "")}`}
+                          {...external}
+                          className="block hover:text-red-600"
+                        >
+                          {tab.label}: {n}
+                        </a>
+                      ))
                     ) : (
                       <span key={tab.id} className="block text-ink-400/70">
                         {tab.label}: number pending &mdash; to be added

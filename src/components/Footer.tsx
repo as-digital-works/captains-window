@@ -5,6 +5,17 @@ import { WhatsAppIcon } from "./icons/WhatsAppIcon";
 import { brand, contact, nav, social } from "../data/content";
 import { external, telHref } from "../lib/links";
 
+const phoneOffices = [
+  { label: "Calicut", numbers: contact.phones },
+  { label: "Gurgaon", numbers: contact.phonesGurgaon },
+];
+
+const whatsappOffices = [
+  { label: "Calicut", numbers: [contact.whatsapp] },
+  { label: "Gurgaon", numbers: contact.whatsappGurgaon },
+  ...(contact.whatsappUAEPending ? [] : [{ label: "UAE", numbers: [contact.whatsappUAE] }]),
+];
+
 export function Footer() {
   return (
     <footer className="bg-navy-950 border-t border-white/10">
@@ -65,23 +76,40 @@ export function Footer() {
         <div>
           <h4 className="text-red-500 text-xs tracking-[0.25em] uppercase mb-4">Contact</h4>
           <ul className="space-y-2 text-sm text-white/60">
-            <li>
-              {contact.phones.map((p, i) => (
-                <span key={p}>
-                  {i > 0 && " / "}
-                  <a href={telHref(p)} className="hover:text-white transition-colors">
-                    {p}
-                  </a>
-                </span>
-              ))}
-            </li>
+            {phoneOffices.map((office) => (
+              <li key={office.label}>
+                <span className="text-white/90">{office.label}:</span>{" "}
+                {office.numbers.map((p, i) => (
+                  <span key={p}>
+                    {i > 0 && " / "}
+                    <a href={telHref(p)} className="whitespace-nowrap hover:text-white transition-colors">
+                      {p}
+                    </a>
+                  </span>
+                ))}
+              </li>
+            ))}
             <li className="flex items-start gap-1.5">
               <WhatsAppIcon size={14} className="text-[#25D366] shrink-0 mt-0.5" />
-              <span>
-                {contact.whatsapp} (India)
-                {!contact.whatsappUAEPending && ` / ${contact.whatsappUAE} (UAE)`}
-                {contact.whatsappUAEPending && " · UAE number pending"}
-              </span>
+              <ul className="space-y-1" aria-label="WhatsApp">
+                {whatsappOffices.map((office) => (
+                  <li key={office.label}>
+                    <span className="text-white/90">{office.label}:</span>{" "}
+                    {office.numbers.map((n, i) => (
+                      <span key={n}>
+                        {i > 0 && " / "}
+                        <a
+                          href={`https://wa.me/${n.replace(/\D/g, "")}`}
+                          {...external}
+                          className="whitespace-nowrap hover:text-white transition-colors"
+                        >
+                          {n}
+                        </a>
+                      </span>
+                    ))}
+                  </li>
+                ))}
+              </ul>
             </li>
             <li>
               <a href={`mailto:${contact.email}`} className="hover:text-white transition-colors">
