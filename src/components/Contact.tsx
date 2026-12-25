@@ -101,8 +101,11 @@ export function Contact() {
               <Mail className="text-red-600 shrink-0 mt-1" size={20} />
               <div>
                 <div className="text-navy-900 text-sm font-medium mb-1">Email</div>
-                <a href={`mailto:${contact.email}`} className="text-ink-600 text-sm hover:text-red-600">
+                <a href={`mailto:${contact.email}`} className="block text-ink-600 text-sm leading-relaxed hover:text-red-600">
                   {contact.email}
+                </a>
+                <a href={`mailto:${contact.emailGurgaon}`} className="block text-ink-600 text-sm leading-relaxed break-words hover:text-red-600">
+                  Gurgaon, India: {contact.emailGurgaon}
                 </a>
               </div>
             </div>

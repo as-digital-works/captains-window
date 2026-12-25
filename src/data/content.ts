@@ -596,6 +596,7 @@ const groundTrainingLocations: LocationEntry[] = [
     address: "Vipul Plaza, Suncity, 1st Floor – Unit No. 121-123, Sector 54, Golf Course Road, Gurgaon, 122011",
     phone: "+91 70345 16000",
     contactPhones: ["+91 70345 16000", "+91 70344 16000"],
+    email: "info.gurgaon@captainswindow.in",
     // Google business listing link from the client (Captains' Window India Pvt. Ltd., Gurgaon).
     mapsUrl: "https://share.google/x2NH4g0Kl6CI7SRjv",
     showMapEmbed: true,
@@ -679,4 +680,5 @@ export const contact = {
   whatsappUAE: "+971 522954787",
   whatsappUAEPending: false,
   email: "info@captainswindow.in",
+  emailGurgaon: "info.gurgaon@captainswindow.in",
 };

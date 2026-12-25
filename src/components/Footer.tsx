@@ -116,6 +116,12 @@ export function Footer() {
                 {contact.email}
               </a>
             </li>
+            <li>
+              <span className="text-white/90">Gurgaon:</span>{" "}
+              <a href={`mailto:${contact.emailGurgaon}`} className="break-words hover:text-white transition-colors">
+                {contact.emailGurgaon}
+              </a>
+            </li>
             {social.instagramGurgaon && (
               <li>
                 <a
