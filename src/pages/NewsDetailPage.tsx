@@ -23,6 +23,10 @@ function PostBody({ content }: { content: string }) {
             </ul>
           );
         }
+        const image = /^!\[(.*)\]\((.+)\)$/.exec(block);
+        if (image) {
+          return <img key={i} src={image[2]} alt={image[1]} className="w-full rounded-2xl md:rounded-3xl shadow-xl shadow-black/10" />;
+        }
         if (lines[0].startsWith("## ")) {
           const rest = lines.slice(1).join(" ");
           return (
@@ -84,7 +88,7 @@ export function NewsDetailPage() {
           <img
             src={post.coverImage}
             alt={post.title}
-            className={`w-full aspect-[4/3] object-cover ${post.coverPosition ?? "object-center"} rounded-2xl md:rounded-3xl shadow-xl shadow-black/10`}
+            className={`w-full ${post.coverWide ? "aspect-video" : "aspect-[4/3]"} object-cover ${post.coverPosition ?? "object-center"} rounded-2xl md:rounded-3xl shadow-xl shadow-black/10`}
           />
           {post.placeholder && (
             <p className="mt-6 rounded-xl bg-red-50 border border-red-500/20 px-4 py-3 text-xs text-red-700">

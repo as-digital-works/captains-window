@@ -20,12 +20,34 @@ export type NewsPost = {
   excerpt: string;
   coverImage: string;
   coverPosition?: string;
+  /** Show the cover at 16:9 on the article page instead of 4:3. */
+  coverWide?: boolean;
   content: string;
   /** Marks sample posts. Shows a "Sample post" tag until the client replaces it. */
   placeholder?: boolean;
 };
 
 const posts: NewsPost[] = [
+  {
+    slug: "captains-window-aag-philippines",
+    title: "A New Pathway for Aspiring Pilots: Captains' Window Partners with AAG, Philippines",
+    order: -1,
+    excerpt: "Captains' Window India Pvt. Ltd., Gurugram, is now an Authorised Programme Partner of AAG, Philippines, for Ground School Training.",
+    coverImage: "/images/aviators-corner/aag-agreement-handshake.webp",
+    coverPosition: "object-[40%_center]",
+    coverWide: true,
+    content: `We have big news for future pilots. Captains' Window India Pvt. Ltd., Gurugram, is now an Authorised Programme Partner of AAG, Philippines, for Ground School Training under its IndiGo Cadet Pilot Programme.
+
+Ground school is where every pilot's journey begins. It builds the knowledge and discipline that cadets carry into flight training and the cockpit.
+
+![Signing the agreement between Captains' Window and AAG, Philippines](/images/aviators-corner/aag-agreement-signing.webp)
+
+## Thinking about becoming a pilot?
+Speak to our Gurugram team about the programme and whether it is right for you.
+
+- Call: +91 70345 16000 / +91 70344 16000
+- Email: info.gurgaon@captainswindow.in`,
+  },
   {
     slug: "future-of-aviation-in-india",
     title: "The Future of Aviation in India: A New Era of Growth and Opportunities",
